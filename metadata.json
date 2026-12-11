@@ -1,0 +1,6 @@
+{
+  "name": "Selah Bible",
+  "description": "A functional-component React Native Expo (JS) Bible app and live interactive companion with story videos, chapter-by-chapter audio narration, highlights, study notes, and reading plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

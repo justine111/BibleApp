@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Selah Bible",
+    "slug": "selah-bible",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.selah.bible"
+    },
+    "android": {
+      "package": "com.selah.bible"
+    },
+    "plugins": [
+      "expo-video",
+      "expo-av"
+    ]
+  }
+}
